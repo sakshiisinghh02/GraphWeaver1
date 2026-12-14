@@ -1,0 +1,6 @@
+{
+  "name": "GraphRAG Phase 1 Ingestion Workbench",
+  "description": "Modular Python ArXiv ingestion pipeline, source file explorer, and live chunking verifier for LoRA and parameter-efficient fine-tuning research papers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
